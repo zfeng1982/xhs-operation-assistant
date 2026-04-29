@@ -1,2 +1,11 @@
-# xhs-operation-assistant
-这是一个AI Agent的Skill,支持openclaw,qclaw,workbuddy等所有AI agent.主要功能是包括:获取小红书官方帐号最新笔记,热点话题;对小红书帐号和笔记进行打分评价
+# 小红书运营助手
+# 简介
+这是一个AI Agent的Skill,支持openclaw,qclaw,workbuddy等所有AI Agent.
+  - 获取小红书官方帐号最新笔记,也包括了网易蛋仔派对,POPMART泡泡玛特等这类官方品牌笔记 
+  - 获取热点话题,包括话题简介.运营人员可根据热点话题进行二次创作,以获取更多的关注
+  - 对帐号和笔记进行打分评价,包括用户昵称,简介,笔记标题和内容
+## 描述
+1. 官方笔记查询(/xhs/get_op_note_list)：支持分页、按账号精确匹配、按类型精确匹配、按描述模糊搜索（不区分大小写）。
+2. 官方帐号列表(/xhs/get_op_account_list)：返回所有运营账号及其描述，不分页、无过滤。
+3. 热点话题列表(/xhs/get_hot_topic):返回平台热点话题,最多40条,无需分页。
+4. 小红书评分标准提示词接口(/xhs/get_score_prompt):返回用户昵称,简介和笔记标题,内容的评价标准。
